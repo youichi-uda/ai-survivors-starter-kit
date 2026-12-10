@@ -1,0 +1,4 @@
+.godot/
+/addons/godot_mcp/
+*.import
+export/

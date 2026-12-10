@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/upgrade_data.gd" id="1_s"]
+[ext_resource type="Resource" path="res://data/weapons/orbit_candy.tres" id="2_w"]
+
+[resource]
+script = ExtResource("1_s")
+weapon = ExtResource("2_w")
+id = &"level_orbit_candy"
+title = "Orbit Candy +1"
+description = "More damage, faster ticks, +1 orb every 2 levels."
+kind = 0

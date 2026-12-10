@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/upgrade_data.gd" id="1_s"]
+[ext_resource type="Resource" path="res://data/weapons/pop_shot.tres" id="2_w"]
+
+[resource]
+script = ExtResource("1_s")
+weapon = ExtResource("2_w")
+id = &"level_pop_shot"
+title = "Pop Shot +1"
+description = "More damage, faster shots, +1 bullet every 2 levels."
+kind = 0

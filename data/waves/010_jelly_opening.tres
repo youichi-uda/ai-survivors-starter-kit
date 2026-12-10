@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="WaveEntry" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/wave_entry.gd" id="1_s"]
+[ext_resource type="Resource" path="res://data/enemies/jelly.tres" id="2_e"]
+
+[resource]
+script = ExtResource("1_s")
+enemy = ExtResource("2_e")
+start_time = 0.0
+end_time = 90.0
+spawn_interval = 1.2
+batch = 2

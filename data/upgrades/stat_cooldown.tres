@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/upgrade_data.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = &"stat_cooldown"
+title = "Quick Hands"
+description = "-8% weapon cooldowns."
+kind = 2
+stat = &"cooldown_mult"
+amount = -0.08
+max_picks = 5

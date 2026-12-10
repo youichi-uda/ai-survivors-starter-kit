@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_data.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = &"orbit_candy"
+display_name = "Orbit Candy"
+kind = 1
+damage = 8.0
+cooldown = 0.3
+speed = 200.0
+reach = 80.0
+count = 2
+size = 11.0
+pierce = 0
+color = Color(1, 0.85, 0.3, 1)
+max_level = 5

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_data.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = &"runner"
+display_name = "Runner"
+max_hp = 8.0
+speed = 125.0
+contact_damage = 4.0
+xp_value = 1
+radius = 9.0
+color = Color(1, 0.6, 0.3, 1)

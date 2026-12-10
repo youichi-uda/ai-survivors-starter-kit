@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_data.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = &"fizz_aura"
+display_name = "Fizz Aura"
+kind = 2
+damage = 5.0
+cooldown = 0.5
+speed = 0.0
+reach = 95.0
+count = 1
+size = 0.0
+pierce = 0
+color = Color(0.4, 0.95, 0.95, 1)
+max_level = 5

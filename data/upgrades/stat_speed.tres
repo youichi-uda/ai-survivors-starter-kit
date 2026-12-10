@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/upgrade_data.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = &"stat_speed"
+title = "Bouncy Shoes"
+description = "+10% move speed."
+kind = 2
+stat = &"move_speed_mult"
+amount = 0.1
+max_picks = 5

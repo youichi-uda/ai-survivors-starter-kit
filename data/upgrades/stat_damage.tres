@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/upgrade_data.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = &"stat_damage"
+title = "Sugar Rush"
+description = "+15% damage for all weapons."
+kind = 2
+stat = &"damage_mult"
+amount = 0.15
+max_picks = 5
